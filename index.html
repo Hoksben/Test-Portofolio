@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nama Kamu — Web Developer & Designer</title>
+  <meta name="description" content="Portofolio pribadi Nama Kamu — Web Developer & UI Designer. Lihat proyek, keahlian, dan cara menghubungi saya." />
+  <meta name="author" content="Nama Kamu" />
+
+  <!-- Open Graph (untuk preview saat dibagikan) -->
+  <meta property="og:title" content="Nama Kamu — Web Developer & Designer" />
+  <meta property="og:description" content="Portofolio pribadi — proyek, keahlian, dan kontak." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Progress bar baca -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__brand" aria-label="Beranda">
+      <span class="nav__dot"></span> Nama&nbsp;Kamu
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">Tentang</a>
+      <a href="#skills">Keahlian</a>
+      <a href="#projects">Proyek</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="nav__burger" id="navBurger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="hero__inner reveal">
+        <p class="hero__eyebrow">👋 Halo, perkenalkan</p>
+        <h1 class="hero__title">
+          Saya <span class="grad">Nama Kamu</span>,<br />
+          <span class="typed" id="typed"></span><span class="cursor">|</span>
+        </h1>
+        <p class="hero__sub">
+          Saya membangun antarmuka web yang rapi, cepat, dan menyenangkan dipakai.
+          Fokus pada detail, performa, dan pengalaman pengguna.
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong data-count="3">0</strong><span>Tahun Belajar</span></div>
+          <div><strong data-count="12">0</strong><span>Proyek</span></div>
+          <div><strong data-count="8">0</strong><span>Teknologi</span></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Gulir ke bawah">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__index">01</span>
+        <h2 class="section__title">Tentang Saya</h2>
+      </div>
+      <div class="about reveal">
+        <div class="about__avatar">
+          <div class="about__avatar-ring"></div>
+          <div class="about__avatar-inner">NK</div>
+        </div>
+        <div class="about__text">
+          <p>
+            Saya seorang <strong>Web Developer</strong> yang antusias dengan dunia front-end
+            dan desain. Saya senang mengubah ide menjadi produk digital yang nyata —
+            mulai dari sketsa di kertas sampai aplikasi yang berjalan di browser.
+          </p>
+          <p>
+            Saat ini saya mendalami JavaScript modern, React, dan prinsip-prinsip desain
+            antarmuka. Saya percaya kode yang baik itu sederhana, mudah dibaca, dan
+            menyelesaikan masalah nyata.
+          </p>
+          <ul class="about__list">
+            <li>📍 Berbasis di Indonesia</li>
+            <li>🎯 Fokus: Front-end & UI</li>
+            <li>🌱 Sedang belajar: TypeScript & Next.js</li>
+            <li>☕ Bahan bakar: kopi & rasa penasaran</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <span class="section__index">02</span>
+        <h2 class="section__title">Keahlian</h2>
+      </div>
+      <div class="skills reveal">
+        <article class="skill-card">
+          <div class="skill-card__icon">🎨</div>
+          <h3>Front-end</h3>
+          <p>Membangun UI yang responsif dan aksesibel.</p>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-card__icon">⚙️</div>
+          <h3>Tooling</h3>
+          <p>Alur kerja yang efisien dan terkontrol.</p>
+          <div class="tags">
+            <span>Git</span><span>Vite</span><span>npm</span><span>Figma</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-card__icon">🚀</div>
+          <h3>Lainnya</h3>
+          <p>Hal pendukung yang sedang saya kuasai.</p>
+          <div class="tags">
+            <span>Node.js</span><span>REST API</span><span>Tailwind</span><span>SEO</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Bar keahlian -->
+      <div class="bars reveal">
+        <div class="bar">
+          <div class="bar__label"><span>HTML & CSS</span><span>90%</span></div>
+          <div class="bar__track"><div class="bar__fill" data-level="90"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar__label"><span>JavaScript</span><span>80%</span></div>
+          <div class="bar__track"><div class="bar__fill" data-level="80"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar__label"><span>React</span><span>70%</span></div>
+          <div class="bar__track"><div class="bar__fill" data-level="70"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar__label"><span>UI Design</span><span>75%</span></div>
+          <div class="bar__track"><div class="bar__fill" data-level="75"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <span class="section__index">03</span>
+        <h2 class="section__title">Proyek Pilihan</h2>
+      </div>
+      <div class="projects">
+        <article class="project reveal">
+          <div class="project__thumb project__thumb--a">
+            <span>🛍️</span>
+          </div>
+          <div class="project__body">
+            <h3>Toko Online Mini</h3>
+            <p>Etalase produk dengan keranjang belanja dan filter kategori.</p>
+            <div class="tags">
+              <span>React</span><span>CSS</span><span>LocalStorage</span>
+            </div>
+            <div class="project__links">
+              <a href="#" class="link-arrow">Live Demo →</a>
+              <a href="#" class="link-arrow">Kode →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__thumb project__thumb--b">
+            <span>📋</span>
+          </div>
+          <div class="project__body">
+            <h3>Aplikasi To-Do</h3>
+            <p>Catat tugas harian dengan kategori, deadline, dan progres.</p>
+            <div class="tags">
+              <span>JavaScript</span><span>HTML</span><span>CSS</span>
+            </div>
+            <div class="project__links">
+              <a href="#" class="link-arrow">Live Demo →</a>
+              <a href="#" class="link-arrow">Kode →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__thumb project__thumb--c">
+            <span>🌦️</span>
+          </div>
+          <div class="project__body">
+            <h3>Cek Cuaca</h3>
+            <p>Info cuaca real-time berdasarkan kota dengan API publik.</p>
+            <div class="tags">
+              <span>API</span><span>Async JS</span><span>UI</span>
+            </div>
+            <div class="project__links">
+              <a href="#" class="link-arrow">Live Demo →</a>
+              <a href="#" class="link-arrow">Kode →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="contact reveal">
+        <span class="section__index">04</span>
+        <h2 class="contact__title">Mari <span class="grad">berkolaborasi</span></h2>
+        <p class="contact__sub">
+          Punya proyek menarik atau sekadar ingin menyapa? Kotak masuk saya selalu terbuka.
+        </p>
+        <a href="mailto:email@kamu.com" class="btn btn--primary btn--lg">✉️ email@kamu.com</a>
+        <div class="contact__socials">
+          <a href="#" aria-label="GitHub" title="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="Instagram" title="Instagram">Instagram</a>
+          <a href="#" aria-label="Twitter" title="Twitter">Twitter / X</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nama Kamu — Dibuat dengan ❤️ &amp; sedikit kode.</p>
+    <a href="#home" class="footer__top">Kembali ke atas ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
